@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "figlet": "^1.11.2",
+    "readline-sync": "^1.4.10"
+  }
+}

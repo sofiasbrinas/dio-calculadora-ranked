@@ -39,4 +39,4 @@ O Herói tem de saldo de {saldoVitorias} está no nível de {nivel}
 
 ## 📝 Devolutiva
 
-Confira a análise completa da implementação — requisitos atendidos, decisões técnicas e melhorias futuras — em [DEVOLUTIVA-calculadora-ranked.md](./DEVOLUTIVA.md).
+Confira a análise completa da implementação — requisitos atendidos, decisões técnicas e melhorias futuras — em [DEVOLUTIVA.md](./DEVOLUTIVA.md).

@@ -36,3 +36,7 @@ O Herói tem de saldo de {saldoVitorias} está no nível de {nivel}
 2. Implemente a função de cálculo do saldo e a lógica de classificação no arquivo indicado.
 3. Teste com diferentes combinações de vitórias e derrotas para validar todas as faixas de nível.
 4. Faça commit e push da sua solução.
+
+## 📝 Devolutiva
+
+Confira a análise completa da implementação — requisitos atendidos, decisões técnicas e melhorias futuras — em [DEVOLUTIVA-calculadora-ranked.md](./DEVOLUTIVA.md).
